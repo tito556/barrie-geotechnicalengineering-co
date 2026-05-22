@@ -1,0 +1,51 @@
+# Geotechnical Engineering — Barrie
+
+> Geotechnical engineering services in Barrie, Canada.
+
+## Services
+- [Anchors](https://barrie.geotechnicalengineering.co/anchors/)
+- [Atterberg Limits](https://barrie.geotechnicalengineering.co/atterberg-limits/)
+- [Cbr Road](https://barrie.geotechnicalengineering.co/cbr-road/)
+- [Cpt Test](https://barrie.geotechnicalengineering.co/cpt-test/)
+- [Deep Excavations](https://barrie.geotechnicalengineering.co/deep-excavations/)
+- [Excavation Monitoring](https://barrie.geotechnicalengineering.co/excavation-monitoring/)
+- [Excavations](https://barrie.geotechnicalengineering.co/excavations/)
+- [Flexible Pavement](https://barrie.geotechnicalengineering.co/flexible-pavement/)
+- [Footings](https://barrie.geotechnicalengineering.co/footings/)
+- [Foundations](https://barrie.geotechnicalengineering.co/foundations/)
+- [Grain Size](https://barrie.geotechnicalengineering.co/grain-size/)
+- [Ground Improvement](https://barrie.geotechnicalengineering.co/ground-improvement/)
+- [Grouting](https://barrie.geotechnicalengineering.co/grouting/)
+- [In Situ Permeability](https://barrie.geotechnicalengineering.co/in-situ-permeability/)
+- [Investigation](https://barrie.geotechnicalengineering.co/investigation/)
+- [Lab In Situ](https://barrie.geotechnicalengineering.co/lab-in-situ/)
+- [Laboratory](https://barrie.geotechnicalengineering.co/laboratory/)
+- [Liquefaction](https://barrie.geotechnicalengineering.co/liquefaction/)
+- [Masw](https://barrie.geotechnicalengineering.co/masw/)
+- [Mat Foundations](https://barrie.geotechnicalengineering.co/mat-foundations/)
+- [Piles](https://barrie.geotechnicalengineering.co/piles/)
+- [Proctor Tests](https://barrie.geotechnicalengineering.co/proctor-tests/)
+- [Resistivity](https://barrie.geotechnicalengineering.co/resistivity/)
+- [Retaining Walls](https://barrie.geotechnicalengineering.co/retaining-walls/)
+- [Rigid Pavement](https://barrie.geotechnicalengineering.co/rigid-pavement/)
+- [Road Geotechnics](https://barrie.geotechnicalengineering.co/road-geotechnics/)
+- [Sand Cone Density](https://barrie.geotechnicalengineering.co/sand-cone-density/)
+- [Seismic](https://barrie.geotechnicalengineering.co/seismic/)
+- [Seismic Isolation](https://barrie.geotechnicalengineering.co/seismic-isolation/)
+- [Seismic Microzonation](https://barrie.geotechnicalengineering.co/seismic-microzonation/)
+- [Seismic Refraction](https://barrie.geotechnicalengineering.co/seismic-refraction/)
+- [Slope Stability](https://barrie.geotechnicalengineering.co/slope-stability/)
+- [Slopes](https://barrie.geotechnicalengineering.co/slopes/)
+- [Soft Ground Tunnels](https://barrie.geotechnicalengineering.co/soft-ground-tunnels/)
+- [Spt Drilling](https://barrie.geotechnicalengineering.co/spt-drilling/)
+- [Stone Columns](https://barrie.geotechnicalengineering.co/stone-columns/)
+- [Test Pits](https://barrie.geotechnicalengineering.co/test-pits/)
+- [Triaxial](https://barrie.geotechnicalengineering.co/triaxial/)
+- [Vibrocompaction](https://barrie.geotechnicalengineering.co/vibrocompaction/)
+
+## Contact
+- Website: https://barrie.geotechnicalengineering.co/
+
+## About
+This site provides geotechnical engineering services in Barrie, Canada.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
